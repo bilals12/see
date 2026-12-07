@@ -1,5 +1,4 @@
 timestamp,keypresses,mousemoves,leftclicks,rightclicks,middleclicks
-1796076377,628,8.81,45,0,0
 1796081489,0,2.93,5,0,0
 1796081789,0,0.00,0,0,0
 1796082090,0,0.00,0,0,0
@@ -864,3 +863,6 @@ timestamp,keypresses,mousemoves,leftclicks,rightclicks,middleclicks
 1796680211,0,5.14,45,1,0
 1796680511,0,3.72,17,0,0
 1796680811,0,5.18,54,0,0
+1796681111,0,8.28,50,0,0
+1796681411,0,7.88,52,0,0
+1796681711,0,0.59,13,0,0
